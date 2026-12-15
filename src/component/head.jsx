@@ -27,7 +27,7 @@ export default function Head({scrollToAnggota}){
         zoom={1.8}
         className='flex flex-col items-center rounded-es-[3.5vw] rounded-ee-[3.5vw] max-md:rounded-ee-[8vw] max-md:rounded-es-[8vw]'
       >
-      <div className='absolute md:bottom-[15%] max-md:bottom-60 z-20 pr-10 pl-10 max-md:pr-5 max-md:pl-5 w-[100%]'>
+      <div className='absolute md:bottom-[15%] max-md:bottom-60 z-20 pr-10 pl-10 max-md:pr-5 max-md:pl-5 w-[100%] overflow-hidden'>
         <div className='flex flex-row max-md:flex-col max-md:items-center'>
           <h1 className="text-[4.5vw] max-md:text-[9vw] font-semibold text-white">
             Grooth Studio
